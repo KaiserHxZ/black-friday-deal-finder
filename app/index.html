@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Tape — Black Friday Deal Finder, checked 27 Nov 2026</title>
+<meta name="description" content="26 real Black Friday deals across 7 stores and 8 categories, each with sale price, usual price, discount, store link, check time and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">BLACK FRIDAY · 27 NOV 2026 · PRICES CHECKED TODAY</p>
+  <h1>Price Tape</h1>
+  <p class="tagline">Every deal below was read at its store or in a named deals source today, with the discount worked out from the two prices — never from a headline percentage.</p>
+  <div id="stats" class="stats" aria-label="Deal counts"></div>
+  <p id="checked-line" class="checked-line"></p>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <label>Search <input id="search" type="search" placeholder="Try “airpods”, “TV”, “Dyson”…"></label>
+  <label>Category <select id="category"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>Verdict <select id="verdict"></select></label>
+  <label>Min. discount
+    <select id="min-discount">
+      <option value="0">Any</option>
+      <option value="20">20% or more</option>
+      <option value="30">30% or more</option>
+      <option value="40">40% or more</option>
+      <option value="50">50% or more</option>
+    </select>
+  </label>
+  <label>Sort by
+    <select id="sort">
+      <option value="discount">Biggest discount</option>
+      <option value="saving">Biggest saving ($)</option>
+      <option value="price-low">Lowest price</option>
+      <option value="price-high">Highest price</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </label>
+</section>
+
+<p id="count" class="count" aria-live="polite"></p>
+
+<main id="grid" class="grid"></main>
+
+<section class="compare" aria-label="Same product compared across stores">
+  <h2>Same product, compared across stores</h2>
+  <p>Eight products appear at more than one store or in more than one listing. The cheapest listing in each group is the one to beat — but read the notes: colours, configurations and stock differ.</p>
+  <div id="compare"></div>
+</section>
+
+<section class="method" aria-label="How verdicts work">
+  <h2>How to read a verdict</h2>
+  <ul>
+    <li><strong>NEW LOW</strong> — a named source says this is the lowest price it has tracked. Only 4 of 27 deals earn this.</li>
+    <li><strong>STRONG</strong> — a real cut against a stated usual price, with the evidence printed on the card.</li>
+    <li><strong>ROUTINE</strong> — a small cut, or the same price elsewhere. Buy it if you need it, not because the sale says so.</li>
+    <li><strong>INFLATED</strong> — the “usual” price looks raised to make the cut look bigger. None of the 27 deals is marked this way; the label stays available so a weak deal cannot hide.</li>
+  </ul>
+  <p>Discounts are computed from sale and usual prices on this page. If a store page shows a different price when you click through, the store page wins — prices move during Black Friday week.</p>
+</section>
+
+<footer>
+  <p>Price Tape is an independent deal list, not affiliated with any store named here. Store names and product names belong to their owners. All prices in US dollars, checked 27 Nov 2026, 15:54 WIB.</p>
+</footer>
+</body>
+</html>
